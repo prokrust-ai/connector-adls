@@ -1,0 +1,14 @@
+{
+  "type": "object",
+  "properties": {
+    "path": {
+      "type": "string",
+      "maxLength": 512,
+      "pattern": "^([A-Za-z0-9_][A-Za-z0-9_.=-]*/)*[A-Za-z0-9_][A-Za-z0-9_.=-]*[.](csv|parquet)$"
+    }
+  },
+  "required": [
+    "path"
+  ],
+  "additionalProperties": false
+}
